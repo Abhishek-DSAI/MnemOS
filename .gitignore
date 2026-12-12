@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+/ai_config.json
+/screenshots/
+/widgets/notes_cache.txt
